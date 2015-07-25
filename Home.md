@@ -9,3 +9,4 @@ DCPU-16 specifications
 * [LEM1802 (Monitor)](https://github.com/azertyfun/0x10clone/wiki/LEM1802-(monitor))
 * [M35FD (Floppy Drive)](https://github.com/azertyfun/0x10clone/wiki/M35FD-(Floppy-drive))
 * [SPED-3 (3D Vector Display)](https://github.com/azertyfun/0x10clone/wiki/SPED-3-(3D-Vector-Display))
+* [VSS1224 (Speaker)](https://github.com/azertyfun/0x10clone/wiki/VSS1224-(Speaker))
