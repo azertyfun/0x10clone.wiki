@@ -17,7 +17,7 @@ DCPU-16 Hardware Info:
 Description:
     The VSS1224 is a speaker compatible with the DCPU-16.
     It can generate beeps at a fixed amplitude, on a range varying from 50
-    Hz to 2000 Hz.
+    Hz to 1600 Hz.
 
 
 Interrupt Behavior:
@@ -25,6 +25,6 @@ Interrupt Behavior:
     does one of the following actions:
     
     0: If B is nonzero, sets the frequency of the speaker to B Hz (clamped
-       to 50-2000 Hz).
+       to 50-1600 Hz).
        If B is zero, the speaker will stop generating beeps.
 ```
